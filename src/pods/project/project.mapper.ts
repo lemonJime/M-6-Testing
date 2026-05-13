@@ -18,8 +18,8 @@ export const mapProjectFromApiToVm = (
 ): viewModel.Project => {
   return Boolean(project)
     ? {
-        ...project,
-        employees: mapEmployeeSummaryListFromApiToVm(project.employees),
-      }
+      ...project,
+      employees: mapEmployeeSummaryListFromApiToVm(project.employees),
+    }
     : viewModel.createEmptyProject();
 };
